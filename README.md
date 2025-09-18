@@ -1,0 +1,1 @@
+This code defines a base Account class to set interest rates by age and gender. The RDAccount class calculates the total deposited and maturity amount. The MainClass runs the program by creating an RD account, setting interest, and displaying results. It uses inheritance to organize banking logic cleanly.
